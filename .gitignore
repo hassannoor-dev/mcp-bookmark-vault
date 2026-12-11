@@ -1,0 +1,4 @@
+venv/
+bookmarks.db
+__pycache__/
+.vscode/
